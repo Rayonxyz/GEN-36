@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>Projects | My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-white to-teal-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-10 border-b border-white/70 bg-white/85 shadow-sm backdrop-blur-md">
+    <nav aria-label="Main navigation" class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-4 sm:px-8">
+      <a href="index.html" class="text-lg font-extrabold tracking-tight text-slate-950">My Portfolio<span class="text-amber-500">.</span></a>
+      <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium sm:gap-x-7">
+        <li><a href="index.html" class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-teal-50 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">Home</a></li>
+        <li><a href="about.html" class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-teal-50 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">About</a></li>
+        <li><a aria-current="page" href="projects.html" class="rounded-full bg-teal-50 px-3 py-2 font-semibold text-teal-900">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14 md:py-16 lg:py-20">
+    <section>
+      <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-800">Learning in practice</p>
+      <h1 class="mt-2 font-serif text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Projects<span class="text-amber-500">.</span></h1>
+      <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">A collection of class exercises where I practice page structure, forms, and responsive layouts.</p>
+
+      <div class="mt-9 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="group flex flex-col overflow-hidden rounded-3xl border border-white bg-white/85 shadow-lg shadow-slate-900/5 ring-1 ring-slate-200/70 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-teal-900/10">
+          <div class="h-2 bg-gradient-to-r from-teal-500 to-cyan-400"></div>
+          <div class="flex flex-1 flex-col p-6 sm:p-7">
+            <span class="w-fit rounded-full bg-teal-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-teal-800">Forms · HTML</span>
+            <h2 class="mt-4 font-serif text-2xl font-bold text-slate-950">To-Do List</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">A task page with due dates, priorities, and checkboxes for organizing everyday work.</p>
+            <a href="../todo-list/index.html" class="mt-6 inline-flex items-center gap-2 font-bold text-teal-800 transition group-hover:gap-3 hover:text-teal-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">View project <span aria-hidden="true">→</span><span class="sr-only">: To-Do List</span></a>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded-3xl border border-white bg-white/85 shadow-lg shadow-slate-900/5 ring-1 ring-slate-200/70 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-teal-900/10">
+          <div class="h-2 bg-gradient-to-r from-amber-400 to-orange-400"></div>
+          <div class="flex flex-1 flex-col p-6 sm:p-7">
+            <span class="w-fit rounded-full bg-amber-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-800">Responsive layout · Tailwind</span>
+            <h2 class="mt-4 font-serif text-2xl font-bold text-slate-950">Pricing Plans</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">Three plan cards arranged in a responsive grid for phones and larger screens.</p>
+            <a href="../pricing-cards.html" class="mt-6 inline-flex items-center gap-2 font-bold text-teal-800 transition group-hover:gap-3 hover:text-teal-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">View project <span aria-hidden="true">→</span><span class="sr-only">: Pricing Plans</span></a>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded-3xl border border-white bg-white/85 shadow-lg shadow-slate-900/5 ring-1 ring-slate-200/70 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-teal-900/10">
+          <div class="h-2 bg-gradient-to-r from-indigo-500 to-violet-400"></div>
+          <div class="flex flex-1 flex-col p-6 sm:p-7">
+            <span class="w-fit rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Semantic HTML</span>
+            <h2 class="mt-4 font-serif text-2xl font-bold text-slate-950">School Notices</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">A notice page using semantic elements to present school updates clearly.</p>
+            <a href="../school-notice/index.html" class="mt-6 inline-flex items-center gap-2 font-bold text-teal-800 transition group-hover:gap-3 hover:text-teal-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">View project <span aria-hidden="true">→</span><span class="sr-only">: School Notices</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-14 rounded-[2rem] bg-slate-950 p-6 text-white shadow-xl shadow-slate-900/10 sm:mt-20 sm:p-8">
+      <h2 class="font-serif text-2xl font-bold tracking-tight text-white">Skills I’m learning</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200"> HTML Page structure</h3>
+          <p class="mt-1 text-sm leading-6 text-slate-300">Styling With Tailwind CSS.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200">Responsiveness for all screen sizes</h3>
+          <p class="mt-1 text-sm leading-6 text-slate-300">Connecting pages and organizing information.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200">Forms</h3>
+          <p class="mt-1 text-sm leading-6 text-slate-300">Adding labels, inputs, and basic validation.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200/80 bg-white/70">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p>Joey's  Portfolio</p>
+      <a href="index.html" class="font-semibold text-teal-800 hover:text-teal-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">Back to home ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

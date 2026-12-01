@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driver Route | Trotro Mate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-stone-50 text-slate-900 antialiased">
+  <!-- Navigation links between pages. -->
+  <header class="bg-[#052e2b] text-white shadow-sm">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+      <a href="home-forest.html" class="flex items-center gap-3" aria-label="Trotro Mate home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-lime-300 font-black text-emerald-950">T</span>
+        <span class="text-lg font-bold">Trotro <span class="text-lime-300">Mate</span></span>
+      </a>
+      <div class="flex gap-4 text-sm">
+        <a href="passenger-forest.html" class="text-emerald-100">Passenger</a>
+        <a href="driver-forest.html" aria-current="page" class="font-semibold text-lime-300">Driver</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <!-- Driver route form. -->
+    <section class="grid gap-8 py-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+      <div>
+        <a href="home-forest.html" class="text-sm font-semibold text-emerald-700">← Back to home</a>
+        <p class="mt-7 text-sm font-bold uppercase tracking-wider text-emerald-700">Driver route view</p>
+        <h1 class="mt-2 text-4xl font-bold sm:text-5xl">Find passengers along your way.</h1>
+        <p class="mt-4 leading-7 text-slate-600">Choose your route destination to see sample passenger requests heading in the same direction.</p>
+        <form class="mt-7 space-y-4 rounded-3xl bg-white p-5 shadow-xl shadow-emerald-950/10 ring-1 ring-slate-200 sm:p-7">
+          <label class="block text-sm font-semibold">Your starting area
+            <input type="text" name="start" placeholder="e.g. Madina" class="mt-2 min-h-12 w-full rounded-xl border border-slate-200 bg-stone-50 px-4 outline-none focus:border-emerald-700 focus:ring-4 focus:ring-emerald-100">
+          </label>
+          <label class="block text-sm font-semibold">Your destination
+            <input type="text" name="destination" placeholder="e.g. Circle" class="mt-2 min-h-12 w-full rounded-xl border border-slate-200 bg-stone-50 px-4 outline-none focus:border-emerald-700 focus:ring-4 focus:ring-emerald-100">
+          </label>
+          <button type="button" class="min-h-12 w-full rounded-xl bg-emerald-800 px-5 font-bold text-white hover:bg-emerald-950">Show passengers on my route</button>
+          <p class="text-xs text-slate-500">This preview shows example requests. It does not submit or find passengers yet.</p>
+        </form>
+      </div>
+
+      <!-- Static map shows the route and sample passenger markers. -->
+      <section class="rounded-3xl bg-white p-4 shadow-xl shadow-emerald-950/10 ring-1 ring-slate-200 sm:p-6">
+        <div class="flex items-center justify-between"><div><p class="text-xs font-bold uppercase text-emerald-700">Your example route</p><h2 class="mt-1 text-xl font-bold">Madina to Circle</h2></div><span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold">4 waiting</span></div>
+        <div class="relative mt-5 h-64 overflow-hidden rounded-2xl border border-emerald-100 bg-[#e5eee4] sm:h-80">
+          <!-- Decorative blocks and roads create a map-style illustration. -->
+          <div class="absolute left-[8%] top-[12%] h-16 w-28 rotate-[-8deg] rounded-2xl bg-white/75"></div>
+          <div class="absolute right-[7%] top-[20%] h-20 w-24 rotate-[12deg] rounded-2xl bg-white/80"></div>
+          <div class="absolute bottom-[12%] left-[15%] h-16 w-32 rotate-[8deg] rounded-2xl bg-white/80"></div>
+          <div class="absolute left-[-10%] top-1/2 h-5 w-[125%] -translate-y-1/2 rotate-[-17deg] rounded-full border-y-2 border-white bg-slate-200/80"></div>
+          <div class="absolute left-[42%] top-[-15%] h-[130%] w-4 rotate-[22deg] rounded-full border-x-2 border-white bg-slate-200/80"></div>
+          <div class="absolute left-[12%] top-[68%] h-1 w-[73%] rotate-[-18deg] border-t-4 border-dashed border-emerald-700"></div>
+          <span class="absolute left-[8%] top-[60%] rounded-full bg-white px-2.5 py-1.5 text-xs font-bold shadow">Madina</span>
+          <span class="absolute right-[7%] top-[18%] rounded-full bg-white px-2.5 py-1.5 text-xs font-bold shadow">Circle</span>
+          <span class="absolute left-[28%] top-[47%] grid h-9 w-9 place-items-center rounded-full bg-amber-400 font-bold shadow">A</span>
+          <span class="absolute left-[47%] top-[39%] grid h-10 w-10 place-items-center rounded-full bg-emerald-900 text-white shadow-lg">▰</span>
+          <span class="absolute right-[29%] top-[28%] grid h-9 w-9 place-items-center rounded-full bg-amber-400 font-bold shadow">K</span>
+          <span class="absolute right-[19%] bottom-[22%] grid h-9 w-9 place-items-center rounded-full bg-amber-400 font-bold shadow">E</span>
+          <div class="absolute bottom-3 left-3 rounded-lg bg-white/95 px-3 py-2 text-xs shadow">A · K · E = sample passengers</div>
+        </div>
+        <p class="mt-3 text-xs text-slate-500">Map illustration only. Passenger locations are not live.</p>
+      </section>
+    </section>
+
+    <!-- Sample passenger requests along the route. -->
+    <section class="mt-10" aria-labelledby="waiting-heading">
+      <h2 id="waiting-heading" class="text-2xl font-bold">Passengers waiting along your route</h2>
+      <p class="mt-2 text-sm text-slate-500">Matching direction · Sample requests</p>
+      <div class="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <article class="rounded-2xl bg-white p-5 shadow-md ring-1 ring-slate-200"><h3 class="font-bold">Madina Zongo</h3><p class="mt-1 text-sm text-slate-500">Waiting roadside</p><div class="mt-4 rounded-xl bg-emerald-50 p-3 text-sm"><strong>Going to Circle</strong><p class="mt-1">Destination matches your route</p></div></article>
+        <article class="rounded-2xl bg-white p-5 shadow-md ring-1 ring-slate-200"><h3 class="font-bold">Adenta Station</h3><p class="mt-1 text-sm text-slate-500">Waiting roadside</p><div class="mt-4 rounded-xl bg-emerald-50 p-3 text-sm"><strong>Going to Circle</strong><p class="mt-1">Destination matches your route</p></div></article>
+        <article class="rounded-2xl bg-white p-5 shadow-md ring-1 ring-slate-200"><h3 class="font-bold">Atomic Junction</h3><p class="mt-1 text-sm text-slate-500">Waiting roadside</p><div class="mt-4 rounded-xl bg-emerald-50 p-3 text-sm"><strong>Going to Circle</strong><p class="mt-1">Destination matches your route</p></div></article>
+      </div>
+      <!-- Link to the sample connection page. -->
+      <a href="connection-forest.html" class="mt-5 inline-flex rounded-xl bg-emerald-800 px-5 py-3 font-bold text-white">Preview a matched passenger →</a>
+      <p class="mt-4 text-xs text-slate-500">Passenger names and locations are examples. A live system should share a passenger’s location only with relevant drivers.</p>
+    </section>
+
+    <!-- Link to passenger view. -->
+    <section class="mt-10 rounded-3xl bg-emerald-950 p-6 text-white sm:flex sm:items-center sm:justify-between">
+      <div><h2 class="text-xl font-bold">Looking for a ride instead?</h2><p class="mt-2 text-sm text-slate-300">Open the passenger page to see cars traveling toward your destination.</p></div>
+      <a href="passenger-forest.html" class="mt-5 rounded-xl bg-lime-300 px-5 py-3 font-bold text-emerald-950 sm:mt-0">Go to passenger page →</a>
+    </section>
+  </main>
+
+  <!-- Footer links home. -->
+  <footer class="mt-14 border-t border-slate-200 bg-white"><div class="mx-auto flex max-w-7xl justify-between px-4 py-6 text-sm text-slate-500 sm:px-6 lg:px-8"><a href="home-forest.html" class="font-bold">Trotro Mate</a><p>Driver route view · Static preview</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dentacare</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<!-- font awesome-->
+ 
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+ 
+<body>
+    <!--HEADER SECTION-->
+
+    <header class="bg-red-600 fixed top-0 left-0 w-full shadow-md hover:bg-red-900/60 hover:backdrop-blur-lg z-50">
+        <nav class=" w-[1000px] flex mx-auto justify-between px-4 py-4 items-center">
+            <div class="text-3xl text-white tracking-tight font-bold ">
+                DENTACARE
+            </div>
+            <div class="flex items-center space-x-5">
+                <ul class="flex jusstify-between space-x-6">
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">HOME</a></li>
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">ABOUT</a></li>
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">SERVICES</a></li>
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">DOCTORS</a></li>
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">BLOG</a></li>
+                    <li><a href="#" class="text-white hover:text-red-200 hover:scale-105">CONTACTS</a></li>
+
+                    
+                    
+                    
+                </ul> 
+                 <button class="bg-red-900 text-white p-6 rounded-full hover:bg-red-500 shadow-red-700/60 ">
+                        BOOK APPOINTMENT
+
+                    </button>
+                    
+            </div>
+
+
+        </nav>
+    </header>
+
+    <!--HERO PAGE dont fully understand gradient-->
+    <section class=" min-h-scren bg-[url(https://images.unsplash.com/photo-1606811971618-4486d14f3f99)] pt-40 pb-20 bg-cover bg-no-repeat">
+        <div class="bg-gradient-to-b from-red-900/30 to black/50 absolute inset-0"></div>
+        <div text-white w-[700px]>
+<div class="w-[1000px] mx-auto px-6 py-6 mx-auto relative z-10" >
+    <h1 class="text-5xl font-extrabold leading-tight tracking-tight drop-shadow">MODERN DENTISTRY IN A CALM ENVIRONMENT</h1>
+    <P class="text-lg  text-black ">A small river named Duden flows by thier place, providing a serene backdrop for your dental care.</P>
+    <button class="text-lg rounded-full p-4 bg-gradient-to-b from-red-500 to black/30 text-white" >MAKE AN APPOINTMENT</button>
+</div>  
+        </div>
+    </section>
+
+    
+    </div>
+    <div></div><!--Services -->
+    <section class="py-20 bg-gradient-to-b from white to bg-red-200">
+
+<div class="mx-auto px-6  w-[1000px]">
+<h2 class="text-4xl font-extrabold  text-center mb-4  tracking-tight text-black ">Our Services Keep you Smiling</h2>
+<p class="text-black text-center mb-12 w-[700px] mx-auto ">Discover professional dental services crafted to enhance your smile's health and beauty.</p>
+
+    <div class="flex jusstify-between gap-5">
+
+
+        <div class="w-[300px] bg-white rounded-2xl p-4 border-t-6 border-red-400 shadow-lg transition-transform duration-300 hover:-translate-y-2">
+            <div class="text-red-500 mb-4 text-4xl">
+                <i class="fa fa-ambulance" aria-hidden="true"></i>
+            </div>
+            <h3 class=" text-2xl font-bold text-black mb-2" >Emergency Cases</h3>
+            <p class="text-black mb-2">Swift,compassionate care for dental emergencies</p>
+            <p class="font-bold text-red-700">+ (123) 456 7890</p>
+        </div>
+
+
+        <div class="w-[300px] bg-white rounded-2xl p-4 border-t-6 border-red-400 shadow-lg transition-transform duration-300 hover:-translate-y-2">
+            <div class ="text-red-500 mb-4 text-4xl">
+                <i class="fa-solid fa-clock text-4xl text-red-500 mb-4"></i>
+            </div>
+            <h3 class=" text-2xl font-bold text-black mb-2" >Opening Hours</h3>
+            <ul class="text-black space-y-2">
+<li> Monday-Friday: 8:00-19:00</li>
+<li> Saturday: 10:00-17:00</li>
+<li> Sunday: 10:00-16:00</li>
+
+
+            </ul>
+        </div>
+
+
+<div class="  w-[300px] bg-white rounded-2xl p-4 border-t-6 border-red-400 shadow-lg transition-transform duration-300 hover:-translate-y-2">
+            <div class="text-red-500 mb-4 text-4xl">
+                <i class="fa-solid fa-calendar text-4xl text-red-500 mb-4"></i> 
+            </div>
+            <h3 class=" text-2xl font-bold text-black mb-2" >Book Appointment</h3>
+            <form class="space-y-4">
+<select class="w-full rounded-lg border border-red-300 bg-red-200 focus:outline-none focus-ring-2 focus-ring-red-100 transition "> 
+<option value="">
+    Select department
+</option>
+<option value="">General department</option>
+<option value="">Orthodontist</option>
+<option value="">Dental Implants</option>
+
+</select>
+
+<input type="text" placeholder="Your Name" class="w-full p-2 rounded-full border border-red-300 focus-ring-2 focus-ring-red-100 transition focus:outline-none">
+<input type="email" placeholder="Email" class="w-full p-2 rounded-full border border-red-300 focus-ring-2 focus-ring-red-100 transition focus:outline-none">
+<input type="tel" placeholder="Phone" class="w-full p-2 rounded-full border border-red-300 focus-ring-2 focus-ring-red-100 transition focus:outline-none">
+<div class="flex w-full gap-1">
+    <input type="date"  class="w-[162px] p-2 rounded-full border border-red-300 bg-red-200">
+    <input type="time"  class="w-[162px] p-2 rounded-full border border-red-300 bg-red-200">
+</div>
+
+<button type="submit" class="w-full bg-red-200 rounded-lg bg-gradient-to-r from-red-400 to-black text-white">BOOK NOW</button>
+
+
+            </form>
+        </div>  
+
+
+</div>
+
+
+    </section>
+
+    <!-- services offered-->
+     <section class="bg-white py-16">
+        <div class="w-[1000px] mx-auto px-6">
+            <div class="text-center flex gap-12 w-full">
+<div class="w[250px] bg-gradient-to-b from-red-200 to-white p-4 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2]"><i class="fa-solid fa-tooth text-4xl text-red-500 mb-4"></i>
+    <h3 class="text-xl text-semibold text-black"> Teeth Whitening</h3>
+</div>
+<!--second-->
+<div class="w[250px] bg-gradient-to-b from-red-200 to-white p-4 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2]"><i class="fa-solid fa-teeth text-4xl text-red-500"></i>
+    <h3 class="text-xl text-semibold text-black"> Teeth Cleaning</h3>
+</div>
+<!--third-->
+<div class="w[250px] bg-gradient-to-b from-red-200 to-white p-4 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2]"><i class="fa-solid fa-ruler text-4xl text-red-500"></i>
+    <h3 class="text-xl text-semibold text-black"> Quality Brackets</h3>
+</div>
+<!-- fourth-->
+ <div class="w[250px] bg-gradient-to-b from-red-200 to-white p-4 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2]"><i class="fa-solid fa-tooth text-4xl text-red-500 mb-4"></i>
+    <h3 class="text-xl text-semibold text-black"> Dental Implants</h3>
+</div>
+
+
+</div>
+
+
+
+        </div>
+     </section>
+
+<!-- doctors section-->
+<section class="y-20 bg-gradient-to-b from-red-300 to-white">
+
+    <div>
+        <h2 class="font-bold text-4xl mb-12 tracking-tight text-center text-black ">Meet Our Expert Team</h2>
+
+        <div class="flex gap-25">
+
+            <!--first-->
+            <div class="w-[250px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 1.jpg" alt="Dentacare doctor" class="w-full h-48 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Joel Johnson</h3>
+                <p class="text-black">Lead Dentist</p>
+            </div>
+            </div>
+            <!--second-->
+            <div class="w-[250px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 2.jpg" alt="Dentacare doctor" class="w-full h-64 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Issac Samuels</h3>
+                <p class="text-black">Dentist</p>
+            </div>
+            </div>
+            <!--third-->
+            <div class="w-[250px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 3.jpg" alt="Dentacare doctor" class="w-full h-64 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Rita Owens</h3>
+                <p class="text-black">Implant Specialist</p>
+            </div>
+            </div>
+
+            <!--fourth-->
+            <div class="w-[250px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image4.jpg" alt="Dentacare doctor" class="w-full h-48 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Chelsea Green</h3>
+                <p class="text-black">Dentist</p>
+            </div>
+            </div>
+            
+        </div>
+    </div>
+
+
+
+</section>
+
+<!--REVIEWS-->
+<section class="p-20 bg-red-200" >
+
+    <div class="width-[1000px] mx-auto px-6">
+        <h2 class="text-4xl font-extrabold text-black text-center mb-4 tracking-tight">What Our Patients Say</h2>
+<p class="text-2xl text-black text-center mb-12 w-[700px] mx-auto"> A small river named Duden flows by their place, offering a serene dental experience.  </p>
+    <div class="flex gap-6">
+    <div class="w-[333px] bg-white p-12 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-6 border-red-700">
+        <p class="text black mb-4">The best dental experience! The staff is so friendly and the environment is so calming</p>
+        <p class="font-semibold text-black">Ruth Badden</p>
+    </div>
+     <div class="w-[333px] bg-white p-12 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-6 border-red-700">
+        <p class="text black mb-4">The best dental experience! The staff is so friendly and the environment is so calming</p>
+        <p class="font-semibold text-black">Silas stone</p>
+    </div>
+     <div class="w-[333px] bg-white p-12 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-6 border-red-700">
+        <p class="text black mb-4">The best dental experience! The staff is so friendly and the environment is so calming</p>
+        <p class="font-semibold text-black">Sue storm</p>
+    </div>
+    </div>
+    </div>
+</section>
+<!-- blog-->
+<section>
+
+    <div class="w-[1000px] mx-auto px-6">
+        <h2 class="text-4xl font-extrabold text-black text-center mb-4 tracking-tight"> Latest Blog Posts </h2>
+        <p class="text-2xl text-black text-center mb-12 w-[700px] mx-auto"> Stay Updated with our latest dental care tips and news </p>
+<div class="flex gap-6">
+    <div class="w-[333px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 5.jpg" alt="Dentacare doctor" class="w-full h-64 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Top 5 tips for a Brighter Smile</h3>
+                <p class="text-black">Learn how to maintain a healthy and bright and bright smile with these simple tips.</p>
+                <a href="#" class="text-red-500 transition-all duration-300"> Read More</a>
+                </div>
+                </div>
+
+               <div class="w-[333px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 6.jpg" alt="Dentacare doctor" class="w-full h-64 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Best foods for healthy gums</h3>
+                <p class="text-black">Learn how to maintain a healthy and bright and bright smile with these simple tips</p>
+                <a href="#" class="text-red-500 transition-all duration-300"> Read More</a>
+                </div>
+                </div>
+
+                <div class="w-[333px] bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-lg">
+                <img src="images/image 7.jpg" alt="Dentacare doctor" class="w-full h-64 object-cover"> 
+                <div class="text-center text-xl font-bold text-black mb-2">
+                <h3>Why Brushng twice a day isnt enough</h3>
+                <p class="text-black">Learn how to actually keep your dental hygiene in peak condition</p>
+                <a href="#" class="text-red-500 transition-all duration-300"> Read More</a>
+                </div>
+                </div>
+
+
+
+    </div>
+</div>
+    </div>
+</section>
+
+<!-- frequently asked questions-->
+
+<section class="py-20 bg-gradient-to-b from-red-200 to-white">
+    <div class="w-[1000px] mx-auto px-6"> 
+        <h2 class="text-4xl font-extrabold text-center text-black mb-4 tracking-tight"> FREQUENTLY ASKED QUESTIONS</h2>
+        <p class="text-black text-center mb-12 w-[700px] mx-auto">Find answer to common dental issues and about our services.</p>
+<div class=" py-6 space-y-4">
+    <details class="bg-red-200 p-6 rounded-lg shadow-lg hover:shadow-lg transition-all duration-300 border-l-6
+    border-red-700">
+<summary class="text-lg font-semibold text-black">Does teeth whitening hurt?</summary>
+<p> Our procedures do not hurt and is done with utmost care.</p>
+</details>
+
+<details class="bg-red-200 p-6 rounded-lg shadow-lg hover:shadow-lg transition-all duration-300 border-l-6
+    border-red-700">
+<summary class="text-lg font-semibold text-black"> What should i do in a dental emergency? </summary>
+<p class="text-black">Visit the nearest hospital</p>
+</details>
+
+<details class="bg-red-200 p-6 rounded-lg shadow-lg hover:shadow-lg transition-all duration-300 border-l-6
+    border-red-700">
+<summary class="text-lg font-semibold text-black">How often should i visit the dentist?</summary>
+<p> At least once every 3 months </p>
+</details>
+
+</div> 
+    </div>
+
+
+</section>
+
+<!-- CONTACTS-->
+
+<section class=" py-20">
+    <div class="w[1000px] mx-auto px-6">
+        <h2 class="text-black text-center font-extrabold text-4xl tracking-tight mb-12 pt-12 ">GET IN TOUCH</h2>
+        <p class="text-center text-black mb-12 mx-auto w-[700px]"> A small river named Duden flows by, creating a serene setting for your inquiries.</p>
+        <div class="flex gap-6">
+            <!-- contact form-->
+<div>
+    <form>
+        <select>
+            <option> </option>
+            <option>Billing</option>
+            <option>Appointment </option>
+            <option>General</option>
+        </select>
+        <input type="text"  placeholder="name" class="w-full p-3 mb-4 bg-red-100  rounded-lg  border border-red-200 text-black focus:outline-none focus:focus-ring-red-100 focus-ring-2 transition duration-300">
+        <input type="email"  placeholder="email" class="w-full p-3 mb-4 bg-red-100  rounded-lg  border border-red-200 text-black focus:outline-none focus:focus-ring-red-100 focus-ring-2 transition duration-300">
+        <textarea></textarea>
+    </form>
+</div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

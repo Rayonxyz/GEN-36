@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ride Connection | Trotro Mate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-stone-50 text-slate-900 antialiased">
+  <!-- Shared navigation links to the other pages. -->
+  <header class="bg-[#052e2b] text-white shadow-sm">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+      <a href="home-forest.html" class="flex items-center gap-3" aria-label="Trotro Mate home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-lime-300 font-black text-emerald-950">T</span>
+        <span class="text-lg font-bold">Trotro <span class="text-lime-300">Mate</span></span>
+      </a>
+      <div class="flex gap-4 text-sm"><a href="passenger-forest.html" class="text-emerald-100">Passenger</a><a href="driver-forest.html" class="text-emerald-100">Driver</a></div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <!-- Static example of a successful route match. -->
+    <section class="mx-auto max-w-3xl text-center">
+      <span class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-lime-100 text-2xl font-bold text-emerald-900">✓</span>
+      <p class="mt-5 text-sm font-bold uppercase tracking-wider text-emerald-700">Sample connection</p>
+      <h1 class="mt-2 text-3xl font-bold sm:text-5xl">A ride is going your way.</h1>
+      <p class="mt-4 leading-7 text-slate-600">This page shows what a passenger and driver could see after a route match. The ride details below are sample content.</p>
+    </section>
+
+    <!-- Pickup, destination, and vehicle information. -->
+    <section class="mt-9 overflow-hidden rounded-3xl bg-white shadow-xl shadow-emerald-950/10 ring-1 ring-slate-200">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 p-5 sm:p-6">
+        <div><p class="text-sm text-slate-500">Matched route</p><h2 class="mt-1 text-xl font-bold">Madina to Circle</h2></div>
+        <span class="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-800">Same direction</span>
+      </div>
+      <div class="grid gap-6 p-5 sm:p-6 md:grid-cols-2">
+        <div class="flex gap-4">
+          <div class="flex flex-col items-center"><span class="mt-1 h-3 w-3 rounded-full bg-emerald-600"></span><span class="my-1 h-12 border-l-2 border-dashed border-slate-300"></span><span class="h-3 w-3 rounded-sm bg-slate-900"></span></div>
+          <div class="space-y-6"><div><p class="text-xs font-semibold uppercase text-slate-500">Passenger pickup</p><p class="mt-1 font-bold">Madina Zongo roadside</p></div><div><p class="text-xs font-semibold uppercase text-slate-500">Destination</p><p class="mt-1 font-bold">Circle</p></div></div>
+        </div>
+        <div class="rounded-xl bg-slate-50 p-4">
+          <p class="text-sm text-slate-500">Trotro details</p>
+          <div class="mt-3 flex items-center gap-3"><span class="grid h-12 w-12 place-items-center rounded-xl bg-emerald-100 text-emerald-800">▰</span><div><p class="font-bold">Madina → Circle</p><p class="text-sm text-slate-600">4 sample seats available</p></div></div>
+          <p class="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">Vehicle, seat count, and pickup details are examples. No driver has been contacted.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Static route illustration. -->
+    <section class="mt-6 rounded-3xl bg-white p-4 shadow-xl ring-1 ring-slate-200 sm:p-6">
+      <h2 class="font-bold">Vehicle and pickup point</h2>
+      <div class="relative mt-4 h-64 overflow-hidden rounded-2xl bg-[#e5eee4] sm:h-72">
+        <!-- Tailwind shapes make the non-interactive map illustration. -->
+        <div class="absolute left-[8%] top-[12%] h-16 w-28 rotate-[-8deg] rounded-2xl bg-white/75"></div>
+        <div class="absolute right-[7%] top-[20%] h-20 w-24 rotate-[12deg] rounded-2xl bg-white/80"></div>
+        <div class="absolute left-[-10%] top-1/2 h-5 w-[125%] -translate-y-1/2 rotate-[-17deg] rounded-full border-y-2 border-white bg-slate-200/80"></div>
+        <div class="absolute left-[42%] top-[-15%] h-[130%] w-4 rotate-[22deg] rounded-full border-x-2 border-white bg-slate-200/80"></div>
+        <div class="absolute left-[12%] top-[68%] h-1 w-[73%] rotate-[-18deg] border-t-4 border-dashed border-emerald-700"></div>
+        <span class="absolute left-[8%] top-[60%] rounded-full bg-white px-3 py-2 text-xs font-bold shadow">Madina</span>
+        <span class="absolute right-[7%] top-[18%] rounded-full bg-white px-3 py-2 text-xs font-bold shadow">Circle</span>
+        <span class="absolute left-[33%] top-[45%] grid h-10 w-10 place-items-center rounded-full bg-emerald-700 text-white shadow-lg">▰</span>
+        <span class="absolute left-[25%] top-[50%] grid h-9 w-9 place-items-center rounded-full bg-amber-400 font-bold shadow">P</span>
+      </div>
+      <p class="mt-3 text-xs text-slate-500">The map does not show real-time movement or a real road layout.</p>
+    </section>
+
+    <!-- Example next steps for both people. -->
+    <section class="mt-6 grid gap-4 sm:grid-cols-2">
+      <article class="rounded-3xl bg-white p-5 shadow-md ring-1 ring-slate-200"><p class="font-bold text-emerald-700">Passenger next step</p><h2 class="mt-2 text-xl font-bold">Wait at your selected stop</h2><p class="mt-2 text-sm text-slate-600">In a live service, you would confirm the pickup details and wait for the trotro to arrive.</p></article>
+      <article class="rounded-3xl bg-white p-5 shadow-md ring-1 ring-slate-200"><p class="font-bold text-emerald-700">Driver next step</p><h2 class="mt-2 text-xl font-bold">Check the roadside pickup</h2><p class="mt-2 text-sm text-slate-600">In a live service, you would review the pickup point before deciding whether to stop.</p></article>
+    </section>
+
+    <!-- Return links to both role pages. -->
+    <nav class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
+      <a href="passenger-forest.html" class="rounded-xl bg-emerald-800 px-5 py-3 text-center font-bold text-white">Back to passenger page</a>
+      <a href="driver-forest.html" class="rounded-xl border border-slate-300 bg-white px-5 py-3 text-center font-bold">Back to driver page</a>
+    </nav>
+  </main>
+  <footer class="mt-12 border-t border-slate-200 bg-white"><div class="mx-auto flex max-w-7xl justify-between px-4 py-6 text-sm text-slate-500 sm:px-6 lg:px-8"><a href="home-forest.html" class="font-bold">Trotro Mate</a><p>Ride connection · Static preview</p></div></footer>
+</body>
+</html>

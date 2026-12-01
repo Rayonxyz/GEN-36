@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-green-100 px-4 py-10 text-slate-800">
+   <main class="mx-auto max-w-md rounded-2xl bg-white p-6 shadow-lg sm:p-8">
+    <h1 class="mb-6 text-2xl font-bold tracking-tight text-green-700 text-center">JOEYS TO DO LIST</h1>
+<!-- form -->
+    <form id="task-form" class="flex flex-col gap-4">
+      
+ <div>
+   <label for="task-name" class="mb-1 block text-sm font-medium text-green-700">Task name</label>
+  <input type="text" id="task-name" name="task-name" required class="w-full rounded-lg border border-green-200 px-3 py-2 outline-none focus:border-green-500 focus:ring-2 focus:ring-green-200">
+ </div>
+<!-- due date -->
+  <div>
+    <label for="due-date" class="mb-1 block text-sm font-medium text-green-700"> Due date</label>
+  <input type="date" id="due-date" name="due-date" class="w-full rounded-lg border border-green-300 px-3 py-2 text-green-700 outline-none focus:border-green-500 focus:ring-2 focus:ring-green-200">
+  </div>
+<!-- priority -->
+  <div>
+    <label for="priority" class="mb-1 block text-sm font-medium text-green-700">Priority</label>
+  <select id="priority" name="priority" class="w-full rounded-lg border border-slate-green bg-white px-3 py-2 text-green-700 outline-none focus:border-green-500 focus:ring-2 focus:ring-green-200">
+    <option value="low">Low</option>
+    <option value="medium" selected>Medium</option>
+    <option value="high">High</option>
+  </select>
+  </div>
+
+  <button type="submit" class="w-full rounded-lg bg-green-600 px-4 py-3 font-semibold text-green transition hover:bg-green-700 focus:outline-none focus:ring-4 focus:ring-green-200">ADD</button>
+</form>
+
+<section class="mt-8 border-t border-green-200 pt-6">
+<h2 class="mb-4 text-lg font-semibold text-green-800 text-center">TASKS</h2>
+  <ul id="task-list" class="space-y-2">
+    <li class="flex items-center gap-3 rounded-lg bg-green-50 px-3 py-3">
+      <input type="checkbox" id="task-1" checked class="size-4 accent-green-600">
+      <label for="task-1" class="flex-1 text-green-400 line-through">LAY MY BED</label>
+    </li>
+    <li class="flex items-center gap-3 rounded-lg bg-slate-50 px-3 py-3">
+      <input type="checkbox" id="task-2" class="size-4 accent-indigo-600">
+      <label for="task-2" class="flex-1 text-green-700">BRUSH MY TEETH</label>
+    </li>
+    <li class="flex items-center gap-3 rounded-lg bg-green-50 px-3 py-3">
+      <input type="checkbox" id="task-3" class="size-4 accent-green-600">
+      <label for="task-3" class="flex-1 text-green-700">Cook breakfast</label>
+    </li>
+    <li  class="flex items-center gap-3 rounded-lg bg-green-50 px-3 py-3">
+      <input type="checkbox" id="task-4" class="size-4 accent-green-600">
+      <label for="task-4" class="flex-1 text-green-700">Bath the Dog</label>
+    </li>
+    <li class="flex items-center gap-3 rounded-lg bg-green-50 px-3 py-3">
+      <input type="checkbox" id="task-5" class="size-4 accent-indigo-600">
+      <label for="task-5" class="flex-1 text-slate-700">Leave for work</label>
+    </li>
+  </ul>
+     </section>
+  </main>
+</body>
+</html>

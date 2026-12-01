@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To do list</title>
+</head>
+<body>
+  <h1>JOEYS TO DO LIST</h1>
+
+  <form>
+    <label for="task-name">Task name</label>
+    <input type="text" id="task-name" name="task-name">
+
+    <label for="due-date">Due date</label>
+    <input type="date" id="due-date" name="due-date">
+
+    <label for="priority">Priority</label>
+    <select id="priority" name="priority">
+      <option value="low">Low</option>
+      <option value="medium" selected>Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button type="submit">ADD</button>
+  </form>
+
+  <h2>TASKS</h2>
+  <ul>
+    <li><input type="checkbox"> Lay my bed</li>
+    <li><input type="checkbox"> Brush my teeth</li>
+    <li><input type="checkbox"> Cook breakfast</li>
+    <li><input type="checkbox"> Bath the Dog</li>
+    <li><input type="checkbox"> Leave for work</li>
+  </ul>
+
+   <h2>Completed</h2>
+    <ul id="completed-list">
+      <li><input type="checkbox" id="task-6" checked><label for="task-6">Get ready for the day</label></li>
+    </ul>
+</body>
+</html>

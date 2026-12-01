@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-green-300 p-6">
+  <h1 class="mb-6 text-center text-3xl font-bold">Choose a Level</h1>
+
+  <!-- One column on phones, three columns on large screens -->
+  <div class="mx-auto grid max-w-5xl grid-cols-1 gap-6 lg:grid-cols-3">
+
+    <div class="rounded bg-blue-100 p-6 shadow">
+      <h2 class="text-xl font-bold ">Level 1</h2>
+      <p class="my-4 text-2xl font-bold">GH₵50 <span class="text-base font-normal">per year</span></p>
+      <ul class="mb-6 space-y-2">
+        <li>3 projects</li>
+        <li>Email support</li>
+      </ul>
+      <button class="rounded bg-gray-800 px-4 py-2 text-black hover:bg-gray-600">
+        Pick Level
+      </button>
+    </div>
+
+    <div class="relative scale-105 rounded bg-blue-100 p-6 shadow ring-2 ring-blue-500">
+      <span class="absolute -top-3 right-3 rounded bg-blue-500 px-2 py-1 text-sm text-black">
+        Most popular
+      </span>
+      <h2 class="text-xl font-bold">Level 2</h2>
+      <p class="my-4 text-2xl font-bold">GH₵100 <span class="text-base font-normal">per month</span></p>
+      <ul class="mb-6 space-y-2">
+        <li>10 projects</li>
+        <li>Priority support</li>
+      </ul>
+      <button class="rounded bg-gray-600 px-4 py-2 text-black hover:bg-blue-800">
+        Pick Level
+      </button>
+    </div>
+
+    <div class="rounded bg-blue-100 p-6 shadow">
+      <h2 class="text-xl font-bold">Level 3</h2>
+      <p class="my-4 text-2xl font-bold">GH₵150 <span class="text-base font-normal">per month</span></p>
+      <ul class="mb-6 space-y-2">
+        <li>Unlimited projects</li>
+        <li>Team support</li>
+      </ul>
+      <button class="rounded bg-gray-800 px-4 py-2 text-black hover:bg-gray-600">
+        Pick Level
+      </button>
+    </div>
+
+  </div>
+
+  <p class="mx-auto mt-8 max-w-5xl text-black-700">
+    The biggest difference is <code>grid-cols-1 lg:grid-cols-3</code>.
+    It shows one column on phones and three columns on large screens.
+  </p>
+</body>
+</html>
