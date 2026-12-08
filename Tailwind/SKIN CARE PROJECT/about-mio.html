@@ -1,0 +1,77 @@
+<!doctype html> <!-- Use modern HTML. -->
+<html lang="en"> <!-- Set the page language. -->
+<head> <!-- Start page settings. -->
+  <meta charset="UTF-8"> <!-- Support common characters. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Fit the page to phone screens. -->
+  <title>About Mio</title> <!-- Set the browser tab title. -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Load Tailwind CSS. -->
+</head> <!-- End page settings. -->
+<body class="bg-stone-50 text-stone-900"> <!-- Set the page background and text color. -->
+
+  <!-- Header links to all four pages. -->
+  <header class="sticky top-0 z-20 border-b bg-white/95">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4">
+      <a href="index.html" class="text-lg font-bold tracking-widest">AR-SHAKIR</a>
+      <div class="flex flex-wrap gap-5 text-sm">
+        <a href="index.html" class="hover:text-amber-600">Home</a>
+        <a href="products.html" class="hover:text-amber-600">Products</a>
+        <a href="about-mio.html" class="font-semibold text-amber-600">About</a>
+        <a href="reviews.html" class="hover:text-amber-600">Reviews</a>
+      </div>
+      <a href="products.html" class="rounded bg-amber-500 px-4 py-2 text-sm text-white hover:bg-amber-600">Shop Mio</a>
+    </nav>
+  </header>
+
+  <!-- Main About page content. -->
+  <main>
+    <!-- Brand story section becomes two columns on medium screens. -->
+    <section class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 md:grid-cols-2 md:py-16">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">A gentler everyday</p>
+        <h1 class="mt-3 text-4xl font-semibold sm:text-5xl">Good skin days<br>start with <span class="text-amber-600">Mio.</span></h1>
+        <p class="mt-5 leading-7 text-stone-600">We believe a skincare routine should feel like a deep breath. Mio brings together skin-loving essentials and small moments of joy, so caring for yourself feels simple and soothing.</p>
+        <p class="mt-4 leading-7 text-stone-600">From the first cleanse to the last step before bed, our products are designed to fit into real life. We want your routine to feel calm, comfortable, and entirely yours.</p>
+        <a href="products.html" class="mt-6 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Explore the Collection</a>
+      </div>
+      <!-- Use the fruit and product photo as the main About image. -->
+      <img src="image/product-top.jpg" alt="Mio body wash with fruit and nuts" class="h-72 w-full rounded-3xl object-cover sm:h-96">
+    </section>
+
+    <!-- Brand images use responsive sizing. -->
+    <section class="bg-white px-5 py-12 sm:py-16">
+      <div class="mx-auto grid max-w-7xl gap-4 sm:grid-cols-3">
+        <img src="image/body-butter.avif" alt="Mio body butter" class="h-64 w-full rounded-2xl bg-stone-50 object-contain p-4">
+        <img src="image/product-1.webp" alt="Mini Mio massage gel" class="h-64 w-full rounded-2xl bg-stone-50 object-contain p-4">
+        <img src="image/product-bottom.avif" alt="Mio skincare product" class="h-64 w-full rounded-2xl bg-stone-50 object-contain p-4">
+      </div>
+    </section>
+
+    <!-- Brand values form cards that adapt to the screen width. -->
+    <section class="px-5 py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">What matters to us</p>
+        <h2 class="mt-2 text-3xl font-semibold sm:text-4xl">Care in every little detail.</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="rounded-2xl border bg-white p-6"><p class="text-3xl">✦</p><h3 class="mt-4 font-semibold">Thoughtful formulas</h3><p class="mt-2 text-sm leading-6 text-stone-600">Everyday essentials made with care for a comfortable, feel-good routine.</p></article>
+          <article class="rounded-2xl border bg-white p-6"><p class="text-3xl">♡</p><h3 class="mt-4 font-semibold">Small moments matter</h3><p class="mt-2 text-sm leading-6 text-stone-600">We make room for calm, simple rituals that fit into busy days.</p></article>
+          <article class="rounded-2xl border bg-white p-6"><p class="text-3xl">☼</p><h3 class="mt-4 font-semibold">Made for real life</h3><p class="mt-2 text-sm leading-6 text-stone-600">Easy-to-love products help make self-care feel approachable and yours.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Link to customer reviews. -->
+    <section class="bg-amber-100 px-5 py-12 text-center">
+      <img src="image/woman.avif" alt="Woman smiling" class="mx-auto h-16 w-16 rounded-full border-4 border-white object-cover">
+      <h2 class="mt-4 text-3xl font-semibold">Hear it from Mio customers.</h2>
+      <a href="reviews.html" class="mt-5 inline-block rounded border border-stone-500 px-5 py-3 text-sm hover:border-amber-700 hover:text-amber-800">Read the Reviews</a>
+    </section>
+  </main>
+
+  <!-- Footer links back home. -->
+  <footer class="border-t bg-white px-5 py-7 text-center text-sm text-stone-600">
+    <a href="index.html" class="underline">Back to Home</a>
+    <p class="mt-2 text-xs">© 2026 Mio Skincare</p>
+  </footer>
+
+</body> <!-- End the visible page. -->
+</html> <!-- End the HTML document. -->

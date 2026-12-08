@@ -1,0 +1,91 @@
+<!doctype html> <!-- Use modern HTML. -->
+<html lang="en"> <!-- Set the page language. -->
+<head> <!-- Start page settings. -->
+  <meta charset="UTF-8"> <!-- Support common characters. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Fit the page to phone screens. -->
+  <title>Mio Products</title> <!-- Set the browser tab title. -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Load Tailwind CSS. -->
+</head> <!-- End page settings. -->
+<body class="bg-stone-50 text-stone-900"> <!-- Set background and text colors. -->
+
+  <!-- Header navigation links to all pages. -->
+  <header class="sticky top-0 z-20 border-b bg-white/95">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4">
+      <a href="index.html" class="text-lg font-bold tracking-widest">AR-SHAKIR</a>
+      <div class="flex flex-wrap gap-5 text-sm">
+        <a href="index.html" class="hover:text-amber-600">Home</a>
+        <a href="products.html" class="font-semibold text-amber-600">Products</a>
+        <a href="about-mio.html" class="hover:text-amber-600">About</a>
+        <a href="reviews.html" class="hover:text-amber-600">Reviews</a>
+      </div>
+      <a href="#collection" class="rounded bg-amber-500 px-4 py-2 text-sm text-white hover:bg-amber-600">Shop Routine</a>
+    </nav>
+  </header>
+
+  <!-- Main page content. -->
+  <main>
+    <!-- Intro section uses one column on phones and two on larger screens. -->
+    <section class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 md:grid-cols-2 md:py-16">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">Thoughtful care, day to night</p>
+        <h1 class="mt-3 text-4xl font-semibold sm:text-5xl">Your routine,<br><span class="text-amber-600">your own rhythm.</span></h1>
+        <p class="mt-5 max-w-lg leading-7 text-stone-600">Meet gentle essentials made for little moments of care. Start with a cleanser, add a nourishing treatment, and make your routine your own.</p>
+        <a href="#collection" class="mt-6 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Explore Products</a>
+      </div>
+      <!-- Show two product images side by side. -->
+      <div class="flex h-72 items-end justify-center gap-3 rounded-3xl bg-amber-50 p-4 sm:h-96 sm:gap-6">
+        <img src="image/serum.jpg" alt="Mio overnight serum" class="h-56 w-auto object-contain sm:h-72">
+        <img src="image/bath-soak.jpg" alt="Mio bath soak" class="h-64 w-auto object-contain sm:h-80">
+      </div>
+    </section>
+
+    <!-- Product collection cards. -->
+    <section id="collection" class="bg-white px-5 py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">Find your favorites</p>
+        <h2 class="mt-2 text-3xl font-semibold sm:text-4xl">The Mio Collection</h2>
+        <!-- Cards stack on phones, then form two and three columns. -->
+        <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/serum.jpg" alt="Sleeping Smoothie Overnight Serum" class="h-64 w-full bg-white object-contain p-4">
+            <div class="p-5"><h3 class="font-semibold">Sleeping Smoothie Serum</h3><p class="mt-2 text-sm leading-6 text-stone-600">An overnight body serum for a soft, smooth-feeling finish.</p><p class="mt-3 font-semibold">GHS 28</p></div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/bath-soak.jpg" alt="Liquid Yoga Bath Soak" class="h-64 w-full bg-white object-contain p-4">
+            <div class="p-5"><h3 class="font-semibold">Liquid Yoga Bath Soak</h3><p class="mt-2 text-sm leading-6 text-stone-600">A soothing bath-time step for slowing down at the end of the day.</p><p class="mt-3 font-semibold">GHS 24</p></div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/cleanser.avif" alt="Mio cleanser" class="h-64 w-full bg-white object-contain p-4">
+            <div class="p-5"><h3 class="font-semibold">Purifying Skin Cleanser</h3><p class="mt-2 text-sm leading-6 text-stone-600">A gentle cleanser to make your daily wash feel refreshing.</p><p class="mt-3 font-semibold">GHS 22</p></div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/body-butter.avif" alt="Mio body butter" class="h-64 w-full bg-white object-contain p-4">
+            <div class="p-5"><h3 class="font-semibold">Body Butter</h3><p class="mt-2 text-sm leading-6 text-stone-600">A nourishing step to help make skin feel soft and smooth.</p><p class="mt-3 font-semibold">GHS 26</p></div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/product-1.webp" alt="Mini Mio massage gel" class="h-64 w-full bg-white object-contain p-4">
+            <div class="p-5"><h3 class="font-semibold">Mini Moments Massage Gel</h3><p class="mt-2 text-sm leading-6 text-stone-600">A handy little product for a relaxing self-care moment.</p><p class="mt-3 font-semibold">GHS 14</p></div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border bg-stone-50">
+            <img src="image/product-top.jpg" alt="Mio body wash with fruit" class="h-64 w-full bg-white object-cover p-2">
+            <div class="p-5"><h3 class="font-semibold">Sun-Drenched Body Wash</h3><p class="mt-2 text-sm leading-6 text-stone-600">A gentle body wash for a fresh start to your routine.</p><p class="mt-3 font-semibold">GHS 20</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page call to action. -->
+    <section class="px-5 py-14 text-center">
+      <h2 class="text-3xl font-semibold">Make room for a new ritual.</h2>
+      <a href="about-mio.html" class="mt-5 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Get to Know Mio</a>
+    </section>
+  </main>
+
+  <!-- Footer links back home. -->
+  <footer class="border-t px-5 py-7 text-center text-sm text-stone-600">
+    <a href="index.html" class="underline">Back to Home</a>
+    <p class="mt-2 text-xs">© 2026 Mio Skincare</p>
+  </footer>
+
+</body> <!-- End the visible page. -->
+</html> <!-- End the HTML document. -->

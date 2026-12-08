@@ -1,511 +1,226 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SKINCARE PROJECT</title>
+<!doctype html> <!-- Use modern HTML. -->
+<html lang="en"> <!-- Set the page language to English. -->
+<head> <!-- Start the page settings. -->
+  <meta charset="UTF-8"> <!-- Support common characters and symbols. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Make the layout fit phone screens. -->
+  <title>Mio Skincare | Night Time Skin Routine</title> <!-- Set the browser tab title. -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Load Tailwind CSS. -->
+</head> <!-- End the page settings. -->
+<body class="bg-stone-50 text-stone-900"> <!-- Set the page background and text color. -->
 
-  <!-- Load Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
+  <!-- The header contains the logo and navigation. -->
+  <header class="sticky top-0 z-20 border-b border-stone-200 bg-white/95">
+    <!-- Keep the header content centered and spaced. -->
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+      <!-- Link the logo to the home page. -->
+      <a href="index.html" class="text-lg font-bold tracking-widest sm:text-xl">AR-SHAKIR</a>
 
-<body class="bg-white text-gray-900">
-
-  <!-- Navbar -->
-  <nav class="bg-white px-4 py-3 shadow-sm">
-    <div class="mx-auto flex max-w-7xl items-center justify-between">
-
-      <!-- Brand name -->
-      <a href="#home" class="text-sm font-medium sm:text-base">AR-SHAKIR</a>
-
-      <!-- Links shown on medium screens and larger -->
-      <div class="hidden items-center gap-6 text-md md:flex">
-        <a href="#home" class="hover:text-amber-600">Home</a>
-        <a href="#products" class="hover:text-amber-600">Products</a>
-        <a href="#about" class="hover:text-amber-600">About</a>
-        <a href="#reviews" class="hover:text-amber-600">Reviews</a>
+      <!-- Show the full navigation on medium and larger screens. -->
+      <div class="hidden items-center gap-7 text-sm md:flex">
+        <a href="index.html" class="hover:text-amber-600">Home</a>
+        <a href="products.html" class="hover:text-amber-600">Products</a>
+        <a href="about-mio.html" class="hover:text-amber-600">About</a>
+        <a href="reviews.html" class="hover:text-amber-600">Reviews</a>
       </div>
 
-      <!-- Search, shopping bag, and mobile menu button -->
-      <div class="flex items-center gap-3">
-        <button aria-label="Search" class="text-3xl">⌕</button>
-
-        <button
-          aria-label="Shopping bag"
-          class="rounded-sm bg-amber-500 px-2 py-1 text-white"
-        >
-          🛍
-        </button>
-
-        <!-- This button appears on small screens -->
-        <button
-          class="text-xl md:hidden"
-          aria-label="Open menu"
-          aria-expanded="false"
-          onclick="toggleMenu(this)"
-        >
-          ☰
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile links open vertically below the navbar -->
-    <div id="mobile-links" class="mt-3 hidden border-t border-gray-200 pt-3 md:hidden">
-      <div class="flex flex-col gap-4 py-2 text-sm">
-        <a href="#home" class="hover:text-amber-600">Home</a>
-        <a href="#products" class="hover:text-amber-600">Products</a>
-        <a href="#about" class="hover:text-amber-600">About</a>
-        <a href="#reviews" class="hover:text-amber-600">Reviews</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero section -->
-  <section id="home" class="bg-white px-5 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
-    <div class="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
-
-      <!-- Heading, description, and button -->
-      <div class="text-center lg:text-left">
-
-        <!-- Circular decorative button above the heading -->
-        <div class="mb-5 flex justify-center lg:justify-start">
-          <button
-            aria-label="Skincare profile"
-            class="grid h-12 w-12 place-items-center rounded-full border-4 border-amber-400 bg-amber-100 text-xl shadow"
-          >
-            ☺
-          </button>
+      <!-- Use the built-in HTML details element for a no-JavaScript mobile menu. -->
+      <details class="relative md:hidden">
+        <!-- The summary element is the menu button. -->
+        <summary class="cursor-pointer list-none rounded border border-stone-300 px-4 py-2 text-sm">Menu</summary>
+        <!-- These links appear when the menu opens. -->
+        <div class="absolute right-0 z-30 mt-2 flex w-48 flex-col gap-1 rounded-lg border bg-white p-2 shadow-lg">
+          <a href="index.html" class="rounded px-3 py-3 hover:bg-stone-100">Home</a>
+          <a href="products.html" class="rounded px-3 py-3 hover:bg-stone-100">Products</a>
+          <a href="about-mio.html" class="rounded px-3 py-3 hover:bg-stone-100">About</a>
+          <a href="reviews.html" class="rounded px-3 py-3 hover:bg-stone-100">Reviews</a>
         </div>
+      </details>
 
-        <h1 class="text-4xl font-medium leading-none tracking-tight sm:text-5xl lg:text-6xl">
-          Night Time
-          <span class="block text-amber-500">Skin Routine</span>
-        </h1>
+      <!-- Use a link for search; it moves visitors to the products page. -->
+      <a href="products.html" aria-label="Browse products" class="hidden rounded p-2 hover:bg-stone-100 sm:block">⌕</a>
+      <!-- This shopping link leads to the product collection. -->
+      <a href="products.html" aria-label="View products" class="ml-2 rounded bg-amber-500 px-3 py-2 text-sm text-white hover:bg-amber-600">Bag</a>
+    </nav>
+  </header>
 
-        <p class="mx-auto mt-5 max-w-md text-sm leading-6 text-gray-600 sm:text-base lg:mx-0">
-          Make your evening routine feel calm and simple with gentle skincare.
-        </p>
-
-        <a
-          href="#products"
-          class="mt-6 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600"
-        >
-          Browse Full Collection
-        </a>
-
-        <!-- Short product details -->
-        <div class="mx-auto mt-8 grid max-w-md grid-cols-2 gap-6 text-left lg:mx-0">
+  <!-- Main contains the homepage sections. -->
+  <main>
+    <!-- Hero section introduces the nighttime skincare routine. -->
+    <section id="home" class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-12 sm:py-16 md:grid-cols-2 lg:gap-16">
+      <!-- Hero text is centered on phones and left aligned on wider screens. -->
+      <div class="text-center md:text-left">
+        <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-amber-700">Your evening, made softer</p>
+        <h1 class="text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">Night Time<br><span class="text-amber-600">Skin Routine</span></h1>
+        <p class="mx-auto mt-5 max-w-lg text-sm leading-6 text-stone-600 sm:text-base sm:leading-7 md:mx-0">Make your evening routine feel calm and simple with gentle skincare made for everyday care.</p>
+        <!-- This is the main hero button. -->
+        <a href="products.html" class="mt-6 inline-block rounded bg-black px-6 py-3 text-sm text-white hover:bg-amber-600">Browse Full Collection</a>
+        <!-- Show two small notes below the hero button on larger screens. -->
+        <div class="mx-auto mt-8 grid max-w-md grid-cols-2 gap-5 text-left md:mx-0">
           <div>
-            <h2 class="text-lg font-semibold">Material</h2>
-            <p class="mt-2 text-xs leading-5 text-gray-600">
-              Gentle ingredients to help care for your skin overnight.
-            </p>
+            <h2 class="font-semibold">Material</h2>
+            <p class="mt-1 text-xs leading-5 text-stone-600">Gentle everyday care made for your nighttime routine.</p>
           </div>
-
           <div>
-            <h2 class="text-lg font-semibold">Care</h2>
-            <p class="mt-2 text-md leading-5 text-gray-600">
-              A soothing routine made for your evening.
-            </p>
+            <h2 class="font-semibold">Care</h2>
+            <p class="mt-1 text-xs leading-5 text-stone-600">Simple products to help you slow down and unwind.</p>
           </div>
         </div>
       </div>
 
-      <!-- Product images and decorative circles -->
-      <div id="products" class="relative mx-auto flex w-full max-w-xl items-end justify-center gap-0 pt-10 sm:gap-0 lg:pt-0">
+      <!-- Product images sit side by side and grow on wider screens. -->
+      <div class="relative flex min-h-80 items-end justify-center gap-2 rounded-3xl bg-amber-50 px-3 pt-14 sm:gap-5 sm:pt-16 lg:min-h-[32rem]">
+        <!-- A face image decorates the product display. -->
+        <img src="image/woman.avif" alt="Woman smiling" class="absolute left-3 top-3 h-12 w-12 rounded-full border-4 border-amber-400 object-cover sm:left-6 sm:top-6 sm:h-16 sm:w-16">
+        <!-- Serum bottle image. -->
+        <img src="image/serum.jpg" alt="Mio Sleeping Smoothie Overnight Serum" class="h-56 w-auto max-w-[48%] object-contain sm:h-72 lg:h-96">
+        <!-- Bath soak bottle image. -->
+        <img src="image/bath-soak.jpg" alt="Mio Liquid Yoga Bath Soak" class="h-64 w-auto max-w-[48%] object-contain sm:h-80 lg:h-[26rem]">
+        <!-- Another face image decorates the opposite side. -->
+        <img src="image/woman.jpg" alt="Mio skincare customer" class="absolute right-3 top-8 h-12 w-12 rounded-full border-4 border-amber-400 object-cover sm:right-6 sm:top-10 sm:h-16 sm:w-16">
+      </div>
+    </section>
 
-        <!-- Decorative circle near the top left -->
-        <div class="absolute left-4 top-0 grid h-12 w-12 place-items-center rounded-full border-4 border-amber-400 bg-amber-100 text-xl sm:left-10 lg:top-2">
-          ☺
+    <!-- Progress section shows a simple graph and the brand numbers. -->
+    <section class="px-5 py-8">
+      <!-- Place the graph and figures in a responsive panel. -->
+      <div class="mx-auto grid max-w-7xl gap-6 rounded-2xl border border-stone-200 bg-white p-5 sm:p-8 md:grid-cols-4 md:items-center">
+        <!-- Graph area. -->
+        <div class="md:col-span-1">
+          <h2 class="font-semibold">Our Progress</h2>
+          <!-- Draw a simple graph line using inline SVG. -->
+          <svg viewBox="0 0 220 100" role="img" aria-label="A rising progress line" class="mt-3 h-24 w-full">
+            <path d="M8 82 C40 35, 55 95, 90 58 S145 65, 175 30 S200 28, 214 12" fill="none" stroke="#1c1917" stroke-width="4" stroke-linecap="round"/>
+          </svg>
         </div>
-
-        <!-- Decorative circle near the top right -->
-        <div class="absolute right-4 top-6 grid h-11 w-11 place-items-center rounded-full border-4 border-amber-400 bg-amber-100 text-lg sm:right-10 lg:top-10">
-          ✿
-        </div>
-
-        <!-- Serum bottle with a soft shadow -->
-        <div class="relative">
-          <img
-            src="image/serum.jpg"
-            alt="Mio overnight serum with an orange cap"
-            class="relative z-10 h-56 w-28 object-contain sm:h-72 sm:w-36 md:h-90 md:w-60 lg:h-100 lg:w-60"
-          >
-          <div class="absolute bottom-2 left-1/2 h-3 w-4/5 -translate-x-1/2 rounded-full bg-black/20 blur-md"></div>
-        </div>
-
-        <!-- Bath soak bottle with a soft shadow -->
-        <div class="relative">
-          <img
-            src="image/bath-soak.jpg"
-            alt="Mio bath soak with a purple cap"
-            class="relative z-10 h-64 w-32 object-contain sm:h-80 sm:w-40 md:h-100 md:w-60 lg:h-100 lg:w-60"
-          >
-          <div class="absolute bottom-2 left-1/2 h-3 w-4/5 -translate-x-1/2 rounded-full bg-black/20 blur-md"></div>
+        <!-- Three statistics display in a row on larger screens. -->
+        <div class="grid grid-cols-3 gap-3 text-center md:col-span-3">
+          <div><p class="text-3xl font-bold text-amber-600 sm:text-4xl">56</p><p class="mt-1 text-xs text-stone-600">Countries supported</p></div>
+          <div><p class="text-3xl font-bold text-amber-600 sm:text-4xl">122+</p><p class="mt-1 text-xs text-stone-600">International branches</p></div>
+          <div><p class="text-3xl font-bold text-amber-600 sm:text-4xl">1M+</p><p class="mt-1 text-xs text-stone-600">Sales throughout the world</p></div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- About preview uses three images and a face badge. -->
+    <section id="about" class="mx-auto grid max-w-7xl items-center gap-8 px-5 py-16 md:grid-cols-2 lg:gap-12">
+      <!-- Image collage: one large image and two smaller images. -->
+      <div class="grid grid-cols-2 gap-3">
+        <!-- Large product image. -->
+        <img src="image/product-bottom.avif" alt="Mio skincare product" class="row-span-2 h-full min-h-64 w-full rounded-2xl bg-white object-contain shadow">
+        <!-- Fruit and body wash image. -->
+        <img src="image/product-top.jpg" alt="Mio body wash with fruit" class="h-40 w-full rounded-2xl object-cover shadow sm:h-52">
+        <!-- Smaller product image. -->
+        <img src="image/product-1.webp" alt="Mini Mio massage gel" class="h-40 w-full rounded-2xl bg-white object-contain shadow sm:h-52">
+      </div>
 
-  <!-- Mobile menu button behavior -->
-  <script>
-    function toggleMenu(button) {
-      const menu = document.getElementById("mobile-links");
-      menu.classList.toggle("hidden");
+      <!-- About text and link. -->
+      <div class="relative">
+        <!-- Round portrait badge. -->
+        <img src="image/woman.avif" alt="Woman smiling" class="absolute -right-1 -top-12 h-14 w-14 rounded-full border-4 border-amber-400 object-cover sm:h-16 sm:w-16">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">About Us</p>
+        <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">Thoughtful care for everyday routines.</h2>
+        <p class="mt-4 leading-7 text-stone-600">We believe skincare should feel like a deep breath. Our products bring together gentle care and small moments of joy, so taking care of yourself feels simple and soothing.</p>
+        <p class="mt-3 leading-7 text-stone-600">From your first cleanse to the last step before bed, Mio is designed to fit into real life and help make your routine feel a little more like you.</p>
+        <a href="about-mio.html" class="mt-5 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Discover Mio</a>
+      </div>
+    </section>
 
-      const isOpen = !menu.classList.contains("hidden");
-      button.setAttribute("aria-expanded", isOpen);
-      button.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-    }
-  </script>
-<!-- Progress and statistics section -->
-<section class="px-4 py-8 sm:px-6 lg:px-8">
-  <div class="mx-auto grid max-w-7xl gap-6 rounded-lg border border-gray-200 bg-white p-6 shadow-sm md:grid-cols-2 md:items-center">
+    <!-- Services section describes the brand's main benefits. -->
+    <section class="bg-white px-5 py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">What we offer</p>
+        <h2 class="mt-2 text-3xl font-semibold sm:text-4xl">Our Services</h2>
+        <p class="mx-auto mt-3 max-w-2xl leading-6 text-stone-600">We spend time developing feel-good skincare with thoughtful ingredients and simple steps that fit into your routine.</p>
+        <!-- Service cards become more columns as the screen gets wider. -->
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="rounded-xl border border-stone-200 p-5"><p class="text-3xl">♧</p><h3 class="mt-3 font-semibold">Feel-good care</h3><p class="mt-2 text-sm leading-6 text-stone-600">Simple products for everyday use.</p></article>
+          <article class="rounded-xl border border-stone-200 p-5"><p class="text-3xl">✦</p><h3 class="mt-3 font-semibold">Thoughtful ingredients</h3><p class="mt-2 text-sm leading-6 text-stone-600">Selected with care for your routine.</p></article>
+          <article class="rounded-xl border border-stone-200 p-5"><p class="text-3xl">♡</p><h3 class="mt-3 font-semibold">Gentle routines</h3><p class="mt-2 text-sm leading-6 text-stone-600">Easy steps for a little daily calm.</p></article>
+          <article class="rounded-xl border border-stone-200 p-5"><p class="text-3xl">☼</p><h3 class="mt-3 font-semibold">A softer moment</h3><p class="mt-2 text-sm leading-6 text-stone-600">Make a little time for yourself.</p></article>
+        </div>
+        <!-- This button links to the product page. -->
+        <a href="products.html" class="mt-7 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Browse Products</a>
+      </div>
+    </section>
 
-    <!-- Simple progress chart -->
-    <div>
-      <h2 class="text-sm font-semibold text-gray-900">Our Progress</h2>
-
-      <!-- Decorative line chart -->
-      <svg
-        class="mt-4 h-24 w-full max-w-xs"
-        viewBox="0 0 200 80"
-        fill="none"
-        role="img"
-        aria-label="A line showing growth over time"
-      >
-        <path
-  d="M5 65 C35 50, 45 75, 75 52 S120 60, 145 35 S175 40, 195 15"
-  stroke="#222222"
-  stroke-width="3"
-  stroke-linecap="round"
-/>
-<circle cx="195" cy="15" r="4" fill="#222222" />
-      </svg>
-    </div>
-
-    <!-- Statistics -->
-    <div class="grid grid-cols-3 gap-4 text-center">
+    <!-- Two routine columns are offset from each other to create a diagonal layout. -->
+    <section class="mx-auto grid max-w-7xl gap-8 px-5 py-16 md:grid-cols-2">
+      <!-- First column contains its paragraph above the body butter image. -->
       <div>
-        <p class="text-3xl font-bold text-amber-600 sm:text-4xl">56</p>
-        <p class="mt-2 text-xs text-gray-600 sm:text-sm">Countries supported</p>
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">Purifying Skin Routine</p>
+        <p class="mt-3 leading-7 text-stone-600">Start your routine with gentle cleansing. Follow with body butter to help your skin feel soft, nourished, and comfortable. Take your time and enjoy a few quiet minutes of care.</p>
+        <img src="image/body-butter.avif" alt="Mio body butter" class="mt-5 h-56 w-full rounded-2xl bg-white object-contain shadow sm:h-72">
       </div>
-
-      <div>
-        <p class="text-3xl font-bold text-amber-600 sm:text-4xl">122+</p>
-        <p class="mt-2 text-xs text-gray-600 sm:text-sm">International branches</p>
+      <!-- Second column is pushed down at medium sizes to make the layout diagonal. -->
+      <div class="md:mt-20">
+        <p class="leading-7 text-stone-600">A cleanser is a simple first step for washing away the day. Use it as part of a routine that feels refreshing, easy, and right for you.</p>
+        <img src="image/cleanser.avif" alt="Mio cleanser" class="mt-5 h-56 w-full rounded-2xl bg-white object-contain shadow sm:h-72">
+        <!-- Keep the collection button directly under the second column. -->
+        <a href="products.html" class="mt-5 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Browse Full Collection</a>
       </div>
+    </section>
 
-      <div>
-        <p class="text-3xl font-bold text-amber-600 sm:text-4xl">1M+</p>
-        <p class="mt-2 text-xs text-gray-600 sm:text-sm">Sales worldwide</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-<!-- About Us section -->
-<section id="about" class="px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2">
-
-    <!-- Three product images -->
-    <div class="grid grid-cols-2 gap-3">
-
-      <!-- Large image on the left -->
-      <div class="row-span-2 flex h-72 items-center justify-center rounded-lg bg-white p-2 shadow sm:h-80">
-        <img
-          src="image/product-1.webp"
-          alt="Mio skincare product"
-          class="h-full w-full object-contain"
-        >
-      </div>
-
-      <!-- Top small image -->
-      <div class="flex h-36 items-center justify-center rounded-lg bg-white p-2 shadow sm:h-40">
-        <img
-          src="image/product-top.jpg"
-          alt="Mio skincare products with fruit"
-          class="h-full w-full object-contain"
-        >
-      </div>
-
-      <!-- Bottom small image -->
-      <div class="flex h-36 items-center justify-center rounded-lg bg-white p-2 shadow sm:h-40">
-        <img
-          src="image/product-bottom.avif"
-          alt="Mio skincare products"
-          class="h-full w-full object-contain"
-        >
-      </div>
-
-    </div>
-
-    <!-- About text and portrait button -->
-    <div class="relative text-center lg:text-left">
-
-      <!-- Small circular portrait image -->
-      <img
-        src="image/woman.avif"
-        alt="Woman's face"
-        class="mx-auto mb-4 h-12 w-12 rounded-full border-4 border-amber-400 object-cover shadow lg:absolute lg:-top-12 lg:right-4 lg:mb-0"
-      >
-
-      <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">
-        About Us
-      </h2>
-
-      <p class="mt-4 text-sm leading-6 text-gray-600 sm:text-base">
-        We create gentle skincare products to make your daily routine feel
-        simple, relaxing, and enjoyable.
-      </p>
-
-      <a
-        href="#products"
-        class="mt-6 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600"
-      >
-        Browse Full Collection
-      </a>
-
-    </div>
-
-  </div>
-</section>
-<!-- Our Services section -->
-<section id="services" class="bg-white px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto max-w-7xl text-center">
-
-    <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">
-      Our Services
-    </h2>
-
-    <p class="mx-auto mt-3 max-w-xl text-sm text-gray-600">
-      We put care into every detail, from our ingredients to the way your products reach you.
-    </p>
-
-    <!-- Service cards: 2 columns on small screens, 4 on large screens -->
-    <div class="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-
-      <div class="rounded-lg border border-gray-200 p-5">
-        <div class="text-2xl">🚚</div>
-        <h3 class="mt-3 text-sm font-semibold">Fast Delivery</h3>
-        <p class="mt-2 text-xs text-gray-600">Carefully packed and shipped to your door.</p>
-      </div>
-
-      <div class="rounded-lg border border-gray-200 p-5">
-        <div class="text-2xl">🌿</div>
-        <h3 class="mt-3 text-sm font-semibold">Natural Ingredients</h3>
-        <p class="mt-2 text-xs text-gray-600">Thoughtful ingredients for your skincare routine.</p>
-      </div>
-
-      <div class="rounded-lg border border-gray-200 p-5">
-        <div class="text-2xl">♡</div>
-        <h3 class="mt-3 text-sm font-semibold">Gentle Care</h3>
-        <p class="mt-2 text-xs text-gray-600">Made to make everyday care feel simple.</p>
-      </div>
-
-      <div class="rounded-lg border border-gray-200 p-5">
-        <div class="text-2xl">♻</div>
-        <h3 class="mt-3 text-sm font-semibold">Mindful Packaging</h3>
-        <p class="mt-2 text-xs text-gray-600">Packaging choices made with care.</p>
-      </div>
-
-    </div>
-    <a
-  href="#products"
-  class="mt-8 inline-block rounded bg-black px-5 py-2 text-sm text-white hover:bg-amber-600"
->
-  Browse Full Collection
-</a>
-  </div>
-</section>
-<!-- Purifying Skin Routine section -->
-<section id="routine" class="px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-
-    <!-- First column: heading, paragraph, then body butter image -->
-    <div class="text-center md:text-left">
-      <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl">
-        Purifying Skin Routine
-      </h2>
-
-      <p class="mt-4 text-sm leading-6 text-gray-600">
-        Follow your cleanse with body butter to add moisture and leave your
-        skin feeling soft and comfortable. Its a simple step for everyday
-        skin care.
-      </p>
-
-      <img
-        src="image/body-butter.avif"
-        alt="Mio body butter jar with orange lid"
-        class="mx-auto mt-4 h-40 w-40 object-contain md:mx-0 sm:h-48 sm:w-48"
-      >
-    </div>
-
-    <!-- Second column: cleanser image above the paragraph and button -->
-    <div class="flex flex-col items-center text-center md:items-start md:text-left">
-      <img
-        src="image/cleanser.avif"
-        alt="Mio cleanser tube with green cap"
-        class="h-48 w-32 object-contain sm:h-56 sm:w-40"
-      >
-
-      <p class="mt-4 max-w-sm text-sm leading-6 text-gray-600">
-        Start with a gentle cleanser to wash away the buildup, oil, and
-        impurities from the day. It helps your skin feel clean and refreshed.
-      </p>
-
-      <a
-        href="#products"
-        class="mt-4 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600"
-      >
-        Browse Full Collection
-      </a>
-    </div>
-
-  </div>
-</section>
-<!-- Our Beloved Partners section -->
-<section id="partners" class="px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto grid max-w-7xl items-center gap-8 md:grid-cols-2">
-
-    <!-- Heading, description, and button -->
-    <div class="text-center md:text-left">
-      <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl">
-        Our Beloved Partners
-      </h2>
-
-      <p class="mt-4 max-w-md text-sm leading-6 text-gray-600">
-        We work with trusted partners who share our care for thoughtful
-        skincare and helping people feel good in their skin.
-      </p>
-
-      <a
-        href="#about"
-        class="mt-5 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600"
-      >
-        Learn More
-      </a>
-    </div>
-
-    <!-- Partner names arranged in a circle -->
-    <div class="relative mx-auto h-64 w-64 sm:h-72 sm:w-72">
-
-      <!-- Light circle outline -->
-      <div class="absolute inset-6 rounded-full border border-gray-200"></div>
-
-      <!-- Names positioned around the circle -->
-      <span class="absolute left-1/2 top-0 -translate-x-1/2 text-sm font-semibold text-gray-500">
-        Always
-      </span>
-
-      <span class="absolute right-0 top-1/4 text-sm font-semibold text-gray-500">
-        Pure
-      </span>
-
-      <span class="absolute bottom-1/4 right-0 text-sm font-semibold text-gray-500">
-        Bloom
-      </span>
-
-      <span class="absolute bottom-0 left-1/2 -translate-x-1/2 text-sm font-semibold text-gray-500">
-        Nature
-      </span>
-
-      <span class="absolute bottom-1/4 left-0 text-sm font-semibold text-gray-500">
-        Glow Co.
-      </span>
-
-      <span class="absolute left-0 top-1/4 text-sm font-semibold text-gray-500">
-        Kind Skin
-      </span>
-    </div>
-
-  </div>
-</section>
-<!-- Testimonials section -->
-<section id="reviews" class="px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto max-w-5xl">
-
-    <!-- Section heading -->
-    <div class="text-center">
-      <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl">
-        Testimonials
-      </h2>
-      <p class="mt-2 text-sm text-gray-600">
-        Kind words from our skincare community
-      </p>
-    </div>
-
-    <!-- Testimonial card -->
-    <div class="mt-8 grid items-center gap-6 rounded-lg border border-gray-200 bg-white p-6 shadow-sm sm:p-8 md:grid-cols-[auto_1fr]">
-
-      <!-- Product image -->
-      <img
-        src="image/cleanser.avif"
-        alt="Mio skincare cleanser"
-        class="mx-auto h-32 w-32 object-contain"
-      >
-
-      <!-- Customer quote -->
-      <div>
-        <p class="text-2xl font-bold text-amber-500" aria-label="5 out of 5 stars">
-          “
-        </p>
-
-        <blockquote class="text-sm leading-6 text-gray-700 sm:text-base">
-          “My evening routine feels like a little moment of calm. The products
-          are easy to use, and my skin feels soft and refreshed.”
-        </blockquote>
-
-        <!-- Customer name and rating -->
-        <div class="mt-4 flex items-center gap-3">
-          <img
-            src="image/woman.avif"
-            alt=""
-            class="h-10 w-10 rounded-full object-cover"
-          >
-          <div>
-            <p class="text-sm font-semibold text-gray-900">Mia R.</p>
-            <p class="text-xs text-gray-500">Verified customer · ★★★★★</p>
-          </div>
+    <!-- Partner names sit around a circle. -->
+    <section class="bg-white px-5 py-14">
+      <div class="mx-auto max-w-5xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-700">Working together</p>
+        <h2 class="mt-2 text-3xl font-semibold sm:text-4xl">Our Beloved Partners</h2>
+        <p class="mx-auto mt-3 max-w-xl leading-6 text-stone-600">We are grateful to work with partners who share our care for thoughtful everyday skincare.</p>
+        <!-- The circular partner area resizes on phones and larger screens. -->
+        <div class="relative mx-auto mt-8 h-72 w-72 rounded-full border border-amber-200 sm:h-96 sm:w-96">
+          <span class="absolute left-1/2 top-2 -translate-x-1/2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Allies</span>
+          <span class="absolute right-2 top-1/4 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Mellow</span>
+          <span class="absolute right-0 top-1/2 -translate-y-1/2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Glow Co.</span>
+          <span class="absolute bottom-1/4 right-2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Fresh</span>
+          <span class="absolute bottom-2 left-1/2 -translate-x-1/2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Nature Lab</span>
+          <span class="absolute bottom-1/4 left-2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Purely</span>
+          <span class="absolute left-0 top-1/2 -translate-y-1/2 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Kindred</span>
+          <span class="absolute left-2 top-1/4 rounded bg-stone-50 px-3 py-2 text-xs font-semibold sm:text-sm">Good Day</span>
+          <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-bold tracking-widest text-amber-700">MIO</span>
         </div>
       </div>
+    </section>
 
+    <!-- Testimonial section shows a customer comment and portrait. -->
+    <section id="reviews" class="mx-auto max-w-5xl px-5 py-16">
+      <div class="grid items-center gap-6 rounded-2xl border border-stone-200 bg-white p-6 sm:p-8 md:grid-cols-[auto_1fr]">
+        <img src="image/woman.jpg" alt="Mio customer" class="mx-auto h-24 w-24 rounded-full border-4 border-amber-300 object-cover">
+        <div>
+          <p class="text-xl tracking-widest text-amber-500">★★★★★</p>
+          <blockquote class="mt-3 text-lg leading-7">“My evening routine finally feels like a moment for me. The serum leaves my skin feeling soft and calm.”</blockquote>
+          <p class="mt-4 text-sm font-semibold">A Mio customer</p>
+        </div>
+      </div>
+      <div class="text-center">
+        <a href="reviews.html" class="mt-6 inline-block rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Read More Reviews</a>
+      </div>
+    </section>
+
+    <!-- Newsletter area provides a basic email form. -->
+    <section class="bg-amber-100 px-5 py-14 text-center">
+      <img src="image/woman.avif" alt="" class="mx-auto h-14 w-14 rounded-full border-4 border-white object-cover">
+      <p class="mt-4 text-sm font-semibold uppercase tracking-widest text-amber-800">A softer inbox</p>
+      <h2 class="mt-2 text-3xl font-semibold">Subscribe to our services</h2>
+      <p class="mx-auto mt-3 max-w-lg leading-6 text-stone-600">Sign up for skincare tips, product news, and little reminders to take time for yourself.</p>
+      <!-- This form is a visual HTML example and needs a form service to collect emails. -->
+      <form action="#" class="mx-auto mt-6 flex max-w-lg flex-col gap-3 sm:flex-row">
+        <label for="email" class="sr-only">Email address</label>
+        <input id="email" name="email" type="email" placeholder="Your email address" class="min-w-0 flex-1 rounded border border-stone-300 bg-white px-4 py-3">
+        <button type="submit" class="rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer gives visitors links to the other pages. -->
+  <footer class="border-t bg-white px-5 py-8 text-center text-sm text-stone-600">
+    <p class="font-bold tracking-widest text-stone-900">AR-SHAKIR</p>
+    <div class="mt-3 flex flex-wrap justify-center gap-5">
+      <a href="products.html" class="hover:text-amber-600">Products</a>
+      <a href="about-mio.html" class="hover:text-amber-600">About</a>
+      <a href="reviews.html" class="hover:text-amber-600">Reviews</a>
     </div>
-  </div>
-</section>
-<!-- Subscribe section -->
-<section id="subscribe" class="bg-amber-50 px-4 py-12 sm:px-6 lg:px-8">
-  <div class="mx-auto max-w-2xl text-center">
+    <p class="mt-4 text-xs">© 2026 Mio Skincare</p>
+  </footer>
 
-    <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl">
-      Subscribe to Our Services
-    </h2>
-
-    <p class="mx-auto mt-3 max-w-lg text-sm leading-6 text-gray-600">
-      Sign up for skincare tips, product news, and special offers.
-    </p>
-
-    <!-- Email form -->
-    <form class="mx-auto mt-6 flex max-w-lg flex-col gap-3 sm:flex-row">
-      <label for="email" class="sr-only">Email address</label>
-
-      <input
-        id="email"
-        type="email"
-        placeholder="Enter your email"
-        class="min-w-0 flex-1 rounded border border-gray-300 bg-white px-4 py-3 text-sm focus:border-amber-500 focus:outline-none"
-      >
-
-      <button
-        type="submit"
-        class="rounded bg-black px-5 py-3 text-sm text-white hover:bg-amber-600"
-      >
-        Subscribe
-      </button>
-    </form>
-
-  </div>
-</section>
-</body>
-</html>
+</body> <!-- End the visible page. -->
+</html> <!-- End the HTML document. -->
