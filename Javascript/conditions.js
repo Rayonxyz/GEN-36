@@ -18,7 +18,7 @@ else  {
     console.log("F")
 }
 
-
+// temperature
 const temperature = 50
 if(temperature<=15){
     console.log("cold")
@@ -32,4 +32,14 @@ else if (temperature>=15) {
 }
 else if (temperature>=50) {
     console.log("very hot")
+}
+
+// even and odd number checker
+let number = 32
+if ( number %2 === 0) {
+    console.log("its and even number")
+
+}
+else{
+    console.log("its an odd number")
 }
