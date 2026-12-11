@@ -43,3 +43,12 @@ if ( number %2 === 0) {
 else{
     console.log("its an odd number")
 }
+
+// password lenght checker
+const password = " hello"
+if(password.length>=8){
+console.log("password okay")
+}
+else if(password.length<8) {
+    console.log("password too short")
+}
