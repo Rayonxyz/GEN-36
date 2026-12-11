@@ -4,7 +4,7 @@ function calculateShare(bill, tipPercentage, people) {
   return total / people;
 }
 
-// Example check: $50 bill + 20% tip, split between 2 people = $30 each.
+// Example: $50 bill + 20% tip split between 2 people = $30 each.
 console.log(calculateShare(50, 20, 2));
 
 // 2. Select the page elements
@@ -13,7 +13,18 @@ const tipInput = document.querySelector("#tip");
 const peopleInput = document.querySelector("#people");
 const result = document.querySelector("#result");
 const error = document.querySelector("#error");
+const tipPresets = document.querySelector("#tip-presets");
 const inputs = [billInput, tipInput, peopleInput];
+
+function updateActivePreset() {
+  tipPresets.querySelectorAll("[data-tip]").forEach((button) => {
+    const isActive = button.dataset.tip === tipInput.value;
+    button.classList.toggle("bg-blue-700", isActive);
+    button.classList.toggle("text-white", isActive);
+    button.classList.toggle("bg-slate-100", !isActive);
+    button.classList.toggle("text-slate-700", !isActive);
+  });
+}
 
 // 3. Update the result as the user types
 function updateResult() {
@@ -21,7 +32,7 @@ function updateResult() {
   const tip = Number(tipInput.value);
   const people = Number(peopleInput.value);
 
-  // 4. Show a helpful error instead of displaying NaN.
+  // 4. Show an error instead of NaN when inputs are invalid.
   if (inputs.some((input) => input.value.trim() === "")) {
     result.textContent = "—";
     error.textContent = "Enter the bill, tip percentage, and number of people.";
@@ -52,4 +63,15 @@ function updateResult() {
 }
 
 inputs.forEach((input) => input.addEventListener("input", updateResult));
+tipInput.addEventListener("input", updateActivePreset);
+
+tipPresets.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-tip]");
+  if (!button) return;
+
+  tipInput.value = button.dataset.tip;
+  updateActivePreset();
+  updateResult();
+});
+
 updateResult();
