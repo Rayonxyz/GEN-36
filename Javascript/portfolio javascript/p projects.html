@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>Projects | My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="portfolio.js" defer></script>
+  <style>
+    body.dark { background: #0f172a !important; color: #e2e8f0 !important; }
+    body.dark header, body.dark footer, body.dark .surface { background-color: #1e293b !important; border-color: #334155 !important; }
+    body.dark .surface, body.dark .surface p, body.dark .surface h2 { color: #e2e8f0 !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-white to-teal-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-10 border-b border-white/70 bg-white/90 shadow-sm backdrop-blur-md">
+    <nav aria-label="Main navigation" class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-4 sm:px-8">
+      <a href="portfolio.html" class="text-lg font-extrabold tracking-tight text-slate-950">My Portfolio<span class="text-amber-500">.</span></a>
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-pressed="false" class="rounded-full border border-slate-200 px-3 py-2 text-sm font-semibold">☾ Dark</button>
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold sm:hidden">Menu</button>
+      </div>
+      <ul id="site-menu" class="hidden w-full flex-col gap-2 text-sm font-medium sm:flex sm:w-auto sm:flex-row sm:items-center sm:gap-5">
+        <li><a href="portfolio.html" class="block rounded-full px-3 py-2 hover:bg-teal-50">Home</a></li>
+        <li><a href="p%20about.html" class="block rounded-full px-3 py-2 hover:bg-teal-50">About</a></li>
+        <li><a aria-current="page" href="p%20projects.html" class="block rounded-full bg-teal-50 px-3 py-2 font-semibold text-teal-900">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-16">
+    <section>
+      <p class="text-sm font-bold uppercase tracking-wider text-teal-800">Learning in practice</p>
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Projects<span class="text-amber-500">.</span></h1>
+      <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">A collection of class exercises where I practice page structure, forms, and responsive layouts.</p>
+
+      <div id="project-filters" class="mt-7 flex flex-wrap gap-2" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true" class="rounded-full bg-teal-800 px-4 py-2 text-sm font-semibold text-white">All</button>
+        <button type="button" data-filter="forms" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-teal-900">Forms</button>
+        <button type="button" data-filter="layout" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-teal-900">Responsive layout</button>
+        <button type="button" data-filter="semantic" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-teal-900">Semantic HTML</button>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article data-category="forms" class="surface flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white/85 shadow-lg">
+          <div class="h-2 bg-gradient-to-r from-teal-500 to-cyan-400"></div>
+          <div class="flex flex-1 flex-col p-6">
+            <span class="w-fit rounded-full bg-teal-50 px-3 py-1 text-xs font-bold uppercase text-teal-800">Forms · HTML</span>
+            <h2 class="mt-4 text-2xl font-bold text-slate-950">To-Do List</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">A task page with due dates, priorities, and checkboxes for organizing everyday work.</p>
+            <a href="to do list.html" class="mt-6 font-bold text-teal-800 hover:text-teal-950">View project →</a>
+          </div>
+        </article>
+
+        <article data-category="layout" class="surface flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white/85 shadow-lg">
+          <div class="h-2 bg-gradient-to-r from-amber-400 to-orange-400"></div>
+          <div class="flex flex-1 flex-col p-6">
+            <span class="w-fit rounded-full bg-amber-50 px-3 py-1 text-xs font-bold uppercase text-amber-800">Responsive layout · Tailwind</span>
+            <h2 class="mt-4 text-2xl font-bold text-slate-950">Pricing Plans</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">Three plan cards arranged in a responsive grid for phones and larger screens.</p>
+            <a href="pricing-cards.html" class="mt-6 font-bold text-teal-800 hover:text-teal-950">View project →</a>
+          </div>
+        </article>
+
+        <article data-category="semantic" class="surface flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white/85 shadow-lg">
+          <div class="h-2 bg-gradient-to-r from-indigo-500 to-violet-400"></div>
+          <div class="flex flex-1 flex-col p-6">
+            <span class="w-fit rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold uppercase text-indigo-800">Semantic HTML</span>
+            <h2 class="mt-4 text-2xl font-bold text-slate-950">School Notices</h2>
+            <p class="mt-3 flex-1 leading-7 text-slate-600">A notice page using semantic elements to present school updates clearly.</p>
+            <a href="school-notice.html" class="mt-6 font-bold text-teal-800 hover:text-teal-950">View project →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-14 rounded-[2rem] bg-slate-950 p-6 text-white shadow-xl sm:mt-20 sm:p-8">
+      <h2 class="text-2xl font-bold text-white">Skills I’m learning</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200">HTML page structure</h3>
+          <p class="mt-1 text-sm text-slate-300">Styling with Tailwind CSS.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200">Responsive layouts</h3>
+          <p class="mt-1 text-sm text-slate-300">Connecting pages and organizing information.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
+          <h3 class="font-semibold text-teal-200">Forms</h3>
+          <p class="mt-1 text-sm text-slate-300">Adding labels, inputs, and basic validation.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white/70">
+    <div class="mx-auto flex max-w-6xl justify-between px-5 py-6 text-sm text-slate-500 sm:px-8">
+      <span>Joey's Portfolio</span>
+      <a href="portfolio.html" class="font-semibold text-teal-800">Back to home ↑</a>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="fixed bottom-5 right-5 hidden rounded-full bg-teal-800 px-4 py-3 font-bold text-white shadow-lg hover:bg-teal-900" aria-label="Back to top">↑ Top</button>
+  <script src="portfolio.js" defer></script>
+</body>
+</html>

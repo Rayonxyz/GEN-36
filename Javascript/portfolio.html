@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>Home | My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-white to-teal-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-10 border-b border-blue-300 bg-white/85 shadow-sm backdrop-blur-md">
+    <nav aria-label="Main navigation" class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-4 sm:px-8">
+      <a href="index.html" class="text-lg font-extrabold tracking-tight text-slate-950">Joey's Portfolio<span class="text-blue-800">.</span></a>
+      <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium sm:gap-x-7">
+        <li><a aria-current="page" href="index.html" class="rounded-full bg-teal-50 px-3 py-2 font-extrabold text-blue-900">Home</a></li>
+        <li><a href="about.html" class="rounded-full px-3 py-2 text-blue-900 transition hover:bg-teal-100 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">About</a></li>
+        <li><a href="projects.html" class="rounded-full px-3 py-2 text-blue-900 transition hover:bg-teal-50 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14 md:py-16 lg:py-20">
+    <section class="relative isolate overflow-hidden rounded-[2rem] bg-slate-950 px-6 py-10 text-white shadow-2xl shadow-slate-900/15 sm:px-10 sm:py-14 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-14 lg:py-16">
+      <div class="absolute -right-20 -top-24 -z-10 h-72 w-72 rounded-full bg-teal-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-28 left-1/3 -z-10 h-64 w-64 rounded-full bg-amber-400/15 blur-3xl"></div>
+      <div>
+        <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-teal-300/30 bg-teal-300/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-teal-200"><span class="h-2 w-2 rounded-full bg-amber-200"></span> Building Steadily One line After Another</p>
+        <h1 class="max-w-xl font-sans text-5xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">I am Passionate About Solving Problems.</h1>
+        <p class="mt-6 max-w-xl text-lg leading-8 text-slate-300">I am an aspiring Frontend Developer currently developing my skills in Software Engineering and Artificial Intelligence at Codetrain Ghana.
+.</p>
+        <a href="projects.html" class="mt-8 inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-3 font-bold text-slate-950 shadow-lg shadow-amber-950/20 transition hover:bg-amber-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-200">Browse my projects <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="mt-10 rounded-3xl border border-white/10 bg-white/[0.07] p-6 shadow-inner backdrop-blur sm:p-8 lg:mt-0">
+        <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-200">My Fields</p>
+        <ul class="mt-6 space-y-5 text-slate-500">
+          <li class="flex items-start gap-4"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-300/15 text-xs font-bold text-teal-200">01</span><span class="pt-1">Building clear, semantic page structures in HTML and Tailwind CSS</span></li>
+          <li class="flex items-start gap-4"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-300/15 text-xs font-bold text-teal-200">02</span><span class="pt-1">Creating layouts that are Responsive</span></li>
+          <li class="flex items-start gap-4"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-300/15 text-xs font-bold text-teal-200">03</span><span class="pt-1">Making forms and links easy to use</span></li>
+          <li class="flex items-start gap-4"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-300/15 text-xs font-bold text-teal-200">04</span><span class="pt-1">Building very functional Frontend pages</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="mt-16 grid gap-8 pt-12 sm:mt-20 sm:pt-16 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-800">Get in touch</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">LETS GET INTERACTIVE </h2>
+        <p class="mt-4 max-w-md leading-7 text-slate-600">Have a question or want to talk about a project? Send me a message using the form.</p>
+      </div>
+
+      <form action="#" method="get" class="space-y-5 rounded-3xl border border-white bg-white/90 p-5 shadow-xl shadow-slate-900/5 ring-1 ring-slate-200/70 sm:p-7">
+        <div>
+          <label for="name" class="mb-2 block text-sm font-semibold text-slate-700">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required class="w-full rounded-lg border border-stone-300 bg-stone-50 px-4 py-3 text-slate-900 transition placeholder:text-slate-400 hover:border-teal-600 focus:border-teal-700 focus:bg-white focus:outline-none focus:ring-4 focus:ring-teal-100">
+        </div>
+        <div>
+          <label for="email" class="mb-2 block text-sm font-semibold text-slate-700">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required class="w-full rounded-lg border border-stone-300 bg-stone-50 px-4 py-3 text-slate-900 transition placeholder:text-slate-400 hover:border-teal-600 focus:border-teal-700 focus:bg-white focus:outline-none focus:ring-4 focus:ring-teal-100">
+        </div>
+        <div>
+          <label for="message" class="mb-2 block text-sm font-semibold text-slate-700">Message</label>
+          <textarea id="message" name="message" rows="4" required class="w-full resize-y rounded-lg border border-stone-300 bg-stone-50 px-4 py-3 text-slate-900 transition hover:border-teal-600 focus:border-teal-700 focus:bg-white focus:outline-none focus:ring-4 focus:ring-teal-100"></textarea>
+        </div>
+        <button type="submit" class="rounded-lg bg-teal-800 px-5 py-3 font-semibold text-white transition hover:bg-teal-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200/80 bg-white/70">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p>My Portfolio</p>
+      <p>Learning and building, one page at a time.</p>
+    </div>
+  </footer>
+</body>
+</html>
