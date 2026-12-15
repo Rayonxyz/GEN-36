@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1 id="name">Ama Mensah</h1>
+    <p id="job">Junior Web Developer</p>
+    <button id="theme-btn">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <section>
+      <h2 id="heading">About Me</h2>
+      <p id="about">I love building simple websites.</p>
+    </section>
+
+    <section>
+      <h2>My Projects</h2>
+      <ul id="project-list">
+        <li class="project">Calculator App</li>
+        <li class="project">Todo List</li>
+      </ul>
+
+      <input id="project-input" type="text" placeholder="Type a project name" />
+      <button id="add-btn">Add Project</button>
+      <button id="remove-btn">Remove Last Project</button>
+    </section>
+  </main>
+
+  <!-- The script goes last, so the page is ready before JavaScript runs -->
+  <script src="script.js"></script>
+</body>
+</html>

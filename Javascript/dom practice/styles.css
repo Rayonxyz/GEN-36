@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #FFFFFF;
+  color: #222222;
+}
+
+header {
+  background: #2563EB;
+  color: #FFFFFF;
+  padding: 24px;
+  text-align: center;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+ul {
+  padding: 0;
+}
+
+.project {
+  list-style: none;
+  padding: 10px;
+  margin: 6px 0;
+  background: #F1F5F9;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button,
+input {
+  padding: 8px;
+  margin: 4px 0;
+}
+
+/* Classes that JavaScript will switch on and off */
+.highlight {
+  background: #FDE68A;
+}
+
+body.dark {
+  background: #111827;
+  color: #F9FAFB;
+}
+
+body.dark .project {
+  background: #1F2937;
+}
+
+body.dark .highlight {
+  background: #92400E;
+}
